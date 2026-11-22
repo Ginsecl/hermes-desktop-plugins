@@ -1,0 +1,7 @@
+# 忽略一切
+*
+# 保留 .gitignore 本身
+!.gitignore
+# git 分支切换插件
+!/git-branch/
+!/git-branch/**
